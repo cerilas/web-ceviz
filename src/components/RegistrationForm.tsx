@@ -138,6 +138,9 @@ export default function RegistrationForm({
                   min="0"
                   className="w-full px-4 py-2.5 rounded-lg border border-border bg-white text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition-colors"
                 />
+                <p className="text-xs text-muted-foreground mt-1.5">
+                  Ücretsiz etkinlikler için 0 TL girebilirsiniz.
+                </p>
               </div>
             </div>
           </fieldset>
@@ -278,7 +281,7 @@ export default function RegistrationForm({
                   <div className="flex justify-between">
                     <span className="text-muted-foreground">Banka</span>
                     <span className="font-medium text-foreground">
-                      Ziraat Bankası
+                      TL Hesabı
                     </span>
                   </div>
                   <div className="flex justify-between">
@@ -290,7 +293,7 @@ export default function RegistrationForm({
                   <div className="flex flex-col sm:flex-row sm:justify-between gap-1">
                     <span className="text-muted-foreground">IBAN</span>
                     <span className="font-mono font-medium text-foreground text-xs sm:text-sm">
-                      TR00 0000 0000 0000 0000 0000 00
+                      TR69 0003 2000 0000 0148 0675 30
                     </span>
                   </div>
                 </div>
